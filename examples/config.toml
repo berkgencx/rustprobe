@@ -1,0 +1,29 @@
+interval = 30
+
+[[endpoints]]
+name = "Web"
+url = "https://example.com"
+expected_status = 200
+timeout = 5
+
+[[endpoints]]
+name = "API"
+url = "https://api.example.com/health"
+expected_status = 200
+timeout = 10
+
+[[endpoints]]
+name = "Database"
+host = "localhost"
+port = 5432
+endpoint_type = "tcp"
+timeout = 3
+
+# Optional: configure alerts for down endpoints
+
+# [alerts.discord]
+# webhook_url = "https://discord.com/api/webhooks/your/webhook"
+
+# [alerts.telegram]
+# bot_token = "your-bot-token"
+# chat_id = "your-chat-id"
